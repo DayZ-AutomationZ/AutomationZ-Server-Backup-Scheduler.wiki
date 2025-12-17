@@ -26,3 +26,23 @@ Global settings include:
 * Scheduler tick interval
 * Auto-start behavior
 
+[![Discord-Backup-Server-Webhooks.png](https://i.postimg.cc/bJBqvmTy/Discord-Backup-Server-Webhooks.png)](https://postimg.cc/34msSCVV)
+Discord Notifications
+Receive notifications via Discord webhooks when:
+* Backup starts
+* Backup completes
+* Backup fails
+
+Created by Danny van den Brande
+
+AutomationZ Server Backup Scheduler is free and open-source software.
+
+If this tool helps you automate server tasks, save time,
+or manage multiple servers more easily,
+consider supporting development with a donation.
+
+Donations are optional, but appreciated and help
+support ongoing development and improvements.
+
+Support link: [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/R6R51QD7BU)
+https://ko-fi.com/dannyvandenbrande
