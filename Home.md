@@ -37,32 +37,14 @@ It was originally built for **DayZ server owners** who need reliable automated b
 
 ---
 
-## Screenshots
 
-> Put your screenshots in `images/` and update the links below.
-
-- Dashboard  
-  ![Dashboard](images/01-dashboard.png)
-
-- Backup Jobs  
-  ![Backup Jobs](images/02-backup-jobs.png)
-
-- Profiles  
-  ![Profiles](images/03-profiles.png)
-
-- Settings  
-  ![Settings](images/04-settings.png)
-
-- Discord notifications  
-  ![Discord](images/05-discord.png)
+- Discord notifications  (optional)
 
 ---
 
 # Dashboard
 
 The **Dashboard** is the control center for the scheduler.
-
-![Dashboard](images/01-dashboard.png)
 
 ---
 
@@ -98,8 +80,6 @@ Use **Test Connection** to verify your selected profile credentials and root pat
 # Backup Jobs
 
 Backup Jobs define **what** to download, **from where**, and **when**.
-
-![Backup Jobs](images/02-backup-jobs.png)
 
 ---
 
@@ -158,8 +138,6 @@ Common folders many owners like to snapshot:
 
 Profiles store server connection details so you can reuse them across many jobs.
 
-![Profiles](images/03-profiles.png)
-
 ---
 
 ## Fields
@@ -206,8 +184,6 @@ Then reuse the profiles in different backup jobs.
 
 Settings control scheduler behavior and connection tuning.
 
-![Settings](images/04-settings.png)
-
 ---
 
 ## FTP timeout (seconds)
@@ -242,8 +218,6 @@ Useful if you want a “set it and forget it” machine.
 # Discord Notifications
 
 The app can send simple status updates to a Discord channel using a **Webhook URL**.
-
-![Discord](images/05-discord.png)
 
 ---
 
