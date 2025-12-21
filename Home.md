@@ -254,16 +254,34 @@ Example structure:
 
 
 
-Created by Danny van den Brande
+---
+🧩 Part of AutomationZ Control Center
+This tool is part of the AutomationZ Admin Toolkit:
 
-AutomationZ Server Backup Scheduler is free and open-source software.
+- AutomationZ Uploader
+- AutomationZ Scheduler
+- AutomationZ Server Backup Scheduler
+- AutomationZ Server Health
+- AutomationZ Config Diff
+- AutomationZ Admin Orchestrator
+- AutomationZ Log Cleanup Scheduler
 
-If this tool helps you automate server tasks, save time,
-or manage multiple servers more easily,
-consider supporting development with a donation.
+Together they form a complete server administration solution.
 
-Donations are optional, but appreciated and help
-support ongoing development and improvements.
+### 💚 Support the project
 
-Support link: [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/R6R51QD7BU)
-https://ko-fi.com/dannyvandenbrande
+AutomationZ tools are built for server owners by a server owner.  
+If these tools save you time or help your community, consider supporting development.
+
+☕ Ko-fi: https://ko-fi.com/dannyvandenbrande  
+💬 Discord: https://discord.gg/6g8EPES3BP  
+
+Created by **Danny van den Brande**  
+DayZ AutomationZ
+
+
+Part of the **AutomationZ** project  
+Built to reduce admin workload and remove unnecessary manual server management.
+
+If this tool saves you time or stress, consider supporting development.
+[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/R6R51QD7BU)
